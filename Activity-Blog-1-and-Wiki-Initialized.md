@@ -1,16 +1,15 @@
 Welcome to the CP476-Group-Project wiki!
 
-Meeting Reasoning: Milestone 1 Completion/ Milestone 2 Planning 
+Meeting Reasoning: GitHub Setup 
 
-Date January 26th, 2026, 3:00pm 
+Date: January 23rd, 2026, 6:18pm 
 
 Attendees: George, Jibin, Calvin 
 
-Where: Discord call 
+Where: Instagram group chat messaging to Discord call 
 
-Duration: 30 mins 
+Duration: 1 hour 
 
-Notes/Decision: Discussed more in depth about project’s concentration and target business category, assigned Milestone 1 work to each member as equally as possible, setup future meeting dates for Milestone 2 and confirmed individual responsibilities and deadlines for Milestone 1. 
-
+Notes/Decision: Completed the setup of GitHub repository, Google Colab, GitHub Kanban project board, and discussed multiple project ideas and finalized the project selection. 
 
 
